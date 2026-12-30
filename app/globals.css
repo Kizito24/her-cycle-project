@@ -102,19 +102,11 @@ summary:focus-visible {
 }
 
 .brand-mark {
-  display: grid;
+  display: block;
   width: 42px;
   height: 42px;
-  place-items: center;
-  border: 1px solid rgba(37, 21, 31, 0.12);
-  border-radius: 50% 50% 46% 50%;
-  background: var(--hcp-pink);
-  color: var(--hcp-ink);
-  font-size: 14px;
-  font-weight: 900;
-  letter-spacing: -0.08em;
-  text-transform: uppercase;
-  transform: rotate(-8deg);
+  flex: 0 0 auto;
+  object-fit: contain;
 }
 
 .brand-name {
@@ -2105,5 +2097,227 @@ summary:focus-visible {
   .health-resource-card {
     min-height: 225px;
     padding: 20px;
+  }
+}
+
+.campaign-editorial-page .campaign-detail-hero {
+  padding-bottom: clamp(54px, 7vw, 86px);
+  background:
+    radial-gradient(ellipse at 82% 10%, rgba(237, 58, 161, 0.19), transparent 29%),
+    var(--hcp-plum);
+  color: #fff9fc;
+}
+
+.campaign-editorial-page .campaign-breadcrumbs {
+  color: rgba(255, 249, 252, 0.68);
+}
+
+.campaign-editorial-page .campaign-breadcrumbs a,
+.campaign-editorial-page .campaign-detail-topline .eyebrow {
+  color: #ff92cf;
+}
+
+.campaign-editorial-page .campaign-detail-heading {
+  display: grid;
+  max-width: none;
+  grid-template-areas:
+    "topline art"
+    "title art"
+    "intro art"
+    "meta art";
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
+  align-items: start;
+  gap: 20px clamp(38px, 7vw, 94px);
+  margin-top: clamp(48px, 7vw, 78px);
+}
+
+.campaign-editorial-topline {
+  grid-area: topline;
+}
+
+.campaign-editorial-page .campaign-guide-label {
+  border-color: rgba(255, 249, 252, 0.35);
+  background: transparent;
+  color: rgba(255, 249, 252, 0.82);
+}
+
+.campaign-editorial-title {
+  grid-area: title;
+}
+
+.campaign-editorial-page .campaign-detail-title {
+  max-width: 700px;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(56px, 7.2vw, 92px);
+  font-weight: 500;
+  letter-spacing: -0.065em;
+  line-height: 0.98;
+}
+
+.campaign-editorial-intro {
+  grid-area: intro;
+}
+
+.campaign-editorial-page .campaign-detail-intro {
+  max-width: 650px;
+  color: rgba(255, 249, 252, 0.82);
+  font-size: clamp(16px, 1.6vw, 19px);
+}
+
+.campaign-editorial-art {
+  position: relative;
+  grid-area: art;
+  min-height: 470px;
+  overflow: hidden;
+  margin: 0;
+  border: 7px solid #fff9fc;
+  background: #f7e7ef;
+  box-shadow: 0 26px 56px rgba(12, 5, 10, 0.26);
+}
+
+.campaign-editorial-art img {
+  object-fit: contain;
+}
+
+.campaign-editorial-art figcaption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  padding: 8px 11px;
+  background: rgba(53, 23, 45, 0.92);
+  color: #fff9fc;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.campaign-editorial-page .campaign-detail-meta {
+  grid-area: meta;
+  border-top-color: rgba(255, 249, 252, 0.24);
+  color: rgba(255, 249, 252, 0.7);
+}
+
+.campaign-editorial-page .campaign-detail-body {
+  background: var(--background);
+}
+
+.campaign-editorial-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(285px, 0.52fr);
+  gap: clamp(42px, 7vw, 94px);
+}
+
+.campaign-editorial-page .campaign-article {
+  counter-reset: editorial-section;
+}
+
+.campaign-editorial-page .campaign-article-intro {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(29px, 3.5vw, 42px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.14;
+}
+
+.campaign-editorial-page .campaign-article-section {
+  position: relative;
+  counter-increment: editorial-section;
+  padding: 30px 0 32px 48px;
+}
+
+.campaign-editorial-page .campaign-article-section::before {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  color: var(--hcp-pink-deep);
+  content: counter(editorial-section, decimal-leading-zero);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+.campaign-editorial-page .campaign-article-section h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(23px, 2.5vw, 31px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.campaign-editorial-page .campaign-info-panel {
+  position: sticky;
+  top: 108px;
+  padding: 25px 24px 23px;
+  border: 0;
+  border-top: 4px solid var(--hcp-pink);
+  border-radius: 0;
+  background: #f5eaf0;
+}
+
+.campaign-editorial-page .campaign-takeaway {
+  border-radius: 0;
+  background: var(--hcp-plum);
+}
+
+.campaign-editorial-page .campaign-takeaway span {
+  color: #ff92cf;
+}
+
+.campaign-editorial-page .campaign-takeaway p {
+  color: #fff9fc;
+}
+
+.campaign-editorial-page .campaign-related {
+  border-top: 1px solid var(--hcp-line);
+  background: #fff;
+}
+
+.campaign-editorial-page .campaign-related-heading h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+}
+
+.campaign-editorial-page .campaign-related-card {
+  border: 0;
+  border-top: 2px solid var(--hcp-ink);
+  border-radius: 0;
+  background: transparent;
+}
+
+@media (max-width: 900px) {
+  .campaign-editorial-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .campaign-editorial-page .campaign-detail-heading {
+    grid-template-areas:
+      "topline"
+      "title"
+      "intro"
+      "art"
+      "meta";
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .campaign-editorial-page .campaign-detail-title {
+    font-size: clamp(52px, 12vw, 80px);
+  }
+
+  .campaign-editorial-art {
+    width: min(100%, 520px);
+    min-height: 0;
+    aspect-ratio: 4 / 4.6;
+  }
+
+  .campaign-editorial-page .campaign-info-panel {
+    position: static;
+    max-width: none;
   }
 }

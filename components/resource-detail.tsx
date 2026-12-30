@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { SiteFooter } from '@/components/hcp-footer'
 import { SiteHeader } from '@/components/hcp-header'
@@ -15,6 +16,7 @@ function getResourceHref(resource: LibraryResource) {
 }
 
 export function ResourceDetail({ resource }: { resource: LibraryResource }) {
+  const isCampaign = resource.kind === 'campaign'
   const relatedResources = [
     ...libraryResources.filter(
       (item) => item.slug !== resource.slug && item.kind === resource.kind,
@@ -27,8 +29,14 @@ export function ResourceDetail({ resource }: { resource: LibraryResource }) {
   return (
     <>
       <SiteHeader homeHref="/" />
-      <main className="campaign-page" id="top">
-        <section className="campaign-detail-hero" aria-labelledby="campaign-title">
+      <main
+        className={`campaign-page${isCampaign ? ' campaign-editorial-page' : ''}`}
+        id="top"
+      >
+        <section
+          className="campaign-detail-hero"
+          aria-labelledby="campaign-title"
+        >
           <div className="page-shell">
             <nav className="campaign-breadcrumbs" aria-label="Breadcrumb">
               <Link href="/#resources">Resources</Link>
@@ -36,25 +44,45 @@ export function ResourceDetail({ resource }: { resource: LibraryResource }) {
               <span aria-current="page">{resource.title}</span>
             </nav>
 
-            <div className="campaign-detail-heading">
-              <div className="campaign-detail-topline">
+            <div
+              className={`campaign-detail-heading${isCampaign ? ' campaign-editorial-heading' : ''}`}
+            >
+              <div className="campaign-detail-topline campaign-editorial-topline">
                 <p className="eyebrow">{resource.category}</p>
                 <span className="campaign-guide-label">
-                  {resource.kind === 'guide' ? 'Health guide' : 'Campaign post'}
+                  {isCampaign ? 'Campaign story' : 'Health guide'}
                 </span>
               </div>
-              <h1 className="campaign-detail-title" id="campaign-title">
+              <h1
+                className="campaign-detail-title campaign-editorial-title"
+                id="campaign-title"
+              >
                 {resource.title}
               </h1>
-              <p className="campaign-detail-intro" id="campaign-detail-intro">
+              <p
+                className="campaign-detail-intro campaign-editorial-intro"
+                id="campaign-detail-intro"
+              >
                 {resource.intro}
               </p>
+              {isCampaign && (
+                <figure className="campaign-editorial-art">
+                  <Image
+                    src={resource.image}
+                    alt={resource.alt}
+                    fill
+                    priority
+                    sizes="(max-width: 760px) 90vw, 42vw"
+                  />
+                  <figcaption>Campaign visual · {resource.category}</figcaption>
+                </figure>
+              )}
               <div className="campaign-detail-meta">
-                <span>Her Cycle Project resource library</span>
+                <span>Her Cycle Project</span>
                 <span>
-                  {resource.kind === 'guide'
-                    ? 'WHO sources, summarized in plain language'
-                    : 'Health education, made clear'}
+                  {isCampaign
+                    ? 'Campaign education · not diagnosis'
+                    : 'Health guide · WHO sources, summarized in plain language'}
                 </span>
               </div>
             </div>
@@ -62,10 +90,15 @@ export function ResourceDetail({ resource }: { resource: LibraryResource }) {
         </section>
 
         <section className="campaign-detail-body section-pad">
-          <div className="page-shell campaign-detail-grid">
-            <article className="campaign-article" aria-labelledby="campaign-about-title">
+          <div
+            className={`page-shell campaign-detail-grid${isCampaign ? ' campaign-editorial-grid' : ''}`}
+          >
+            <article
+              className="campaign-article"
+              aria-labelledby="campaign-about-title"
+            >
               <p className="eyebrow">
-                {resource.kind === 'guide' ? 'About this health guide' : 'About this campaign post'}
+                {isCampaign ? 'Campaign feature' : 'About this health guide'}
               </p>
               <h2 className="campaign-article-intro" id="campaign-about-title">
                 {resource.description}

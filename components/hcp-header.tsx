@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 const navigation = [
   { label: 'Topics', href: '#topics' },
   { label: 'Resources', href: '#resources' },
@@ -8,9 +10,14 @@ const navigation = [
 export function BrandMark({ href = '#top' }: { href?: string }) {
   return (
     <a className="brand" href={href} aria-label="Her Cycle Project home">
-      <span className="brand-mark" aria-hidden="true">
-        hc
-      </span>
+      <Image
+        className="brand-mark"
+        src="/main-icon.png"
+        alt=""
+        aria-hidden="true"
+        width={42}
+        height={42}
+      />
       <span className="brand-name">
         Her Cycle <strong>Project</strong>
       </span>
