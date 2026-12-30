@@ -12,7 +12,7 @@ export function CommunityEventSection() {
           <div className="event-poster">
             <Image
               src={classPoster}
-              alt="Flyer for Her Cycle Project’s online breast cancer class featuring Osunmakinwa Omolola and Shokabi Oluwaferanmi, scheduled for October 30, 2026."
+              alt="Flyer for Her Cycle Project’s past online breast cancer class featuring Osunmakinwa Omolola and Shokabi Oluwaferanmi."
               fill
               sizes="(max-width: 760px) 82vw, 34vw"
               className="event-poster-image"
@@ -22,30 +22,27 @@ export function CommunityEventSection() {
         </div>
 
         <div className="event-copy">
-          <p className="eyebrow event-eyebrow">
-            <span className="event-live-dot" aria-hidden="true" />
-            Monthly online class
-          </p>
+          <p className="eyebrow event-eyebrow">From our class archive</p>
           <h2>
-            Let&apos;s learn about <span>breast cancer.</span>
+            Learn together, <span>without judgment.</span>
           </h2>
           <p className="event-description">
-            Join Her Cycle Project for a community learning session on breast
-            cancer — the fundamentals, the signs, and the questions worth asking.
+            Her Cycle Project hosts accessible online conversations about health
+            topics that are often difficult to discuss. A past class is shown below.
           </p>
 
           <div className="event-details" aria-label="Class details">
             <div>
-              <span className="detail-label">When</span>
+              <span className="detail-label">Date</span>
               <strong>Friday, October 30, 2026</strong>
             </div>
             <div>
-              <span className="detail-label">Time</span>
-              <strong>8:00 pm prompt</strong>
+              <span className="detail-label">Status</span>
+              <strong>Completed</strong>
             </div>
             <div>
-              <span className="detail-label">Where</span>
-              <strong>Live on Google Meet</strong>
+              <span className="detail-label">Topic</span>
+              <strong>Breast cancer</strong>
             </div>
           </div>
 
@@ -55,10 +52,10 @@ export function CommunityEventSection() {
             Cycle Project founder and host.
           </p>
           <a className="button button-light" href={instagramUrl} target="_blank" rel="noopener noreferrer">
-            Follow @hercycleproject <span aria-hidden="true">→</span>
+            Check for future classes <span aria-hidden="true">→</span>
           </a>
           <p className="event-follow-note">
-            Check the project&apos;s social page for class access updates.
+            Follow the project&apos;s social page for announcements and access updates.
           </p>
         </div>
       </div>

@@ -13,18 +13,19 @@ export function HeroSection() {
             Health education, with care
           </p>
           <h1>
-            Let&apos;s talk about <span>her health.</span>
+            Health knowledge for <span>every body.</span>
           </h1>
           <p className="hero-description">
             Her Cycle Project makes health knowledge easier to find, understand, and share —
-            from cycle and reproductive health to cancer awareness and community learning.
+            from cycle and reproductive health to cancer awareness and community learning,
+            for people of every gender and lived experience.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#our-work">
-              Explore our work <span aria-hidden="true">→</span>
+            <a className="button button-primary" href="#topics">
+              Explore health topics <span aria-hidden="true">→</span>
             </a>
             <a className="button button-quiet" href="#next-event">
-              See the next class
+              Community learning
             </a>
           </div>
           <div className="hero-note-row">

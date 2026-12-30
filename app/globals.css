@@ -45,7 +45,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -1337,6 +1337,186 @@ summary:focus-visible {
   }
 }
 
+/* Editorial color and topic-directory system */
+.belief-section {
+  background: var(--hcp-plum);
+  color: #fff9fc;
+}
+
+.belief-section .eyebrow,
+.belief-section .belief-heading h2 span {
+  color: #ff92cf;
+}
+
+.belief-section .belief-copy p {
+  color: rgba(255, 249, 252, 0.82);
+}
+
+.belief-section .text-link {
+  border-bottom-color: rgba(255, 249, 252, 0.55);
+}
+
+.belief-ticker {
+  border-top-color: rgba(255, 249, 252, 0.18);
+  color: rgba(255, 249, 252, 0.72);
+}
+
+.focus-card-2 {
+  border-color: #dfb7cf;
+  background: #f5dfe9;
+}
+
+.focus-card-2 .focus-number {
+  color: var(--hcp-pink-deep);
+}
+
+.focus-card-2 p {
+  color: var(--hcp-muted);
+}
+
+.topic-directory {
+  background: #fff;
+}
+
+.topic-directory-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 30px;
+}
+
+.topic-directory-heading h2,
+.trust-inner h2 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 58px);
+  letter-spacing: -0.065em;
+  line-height: 1;
+}
+
+.topic-directory-heading > p {
+  max-width: 330px;
+  margin: 0 0 5px;
+  color: var(--hcp-muted);
+  line-height: 1.6;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.topic-card {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  padding: 24px;
+  border: 1px solid var(--hcp-line);
+  border-radius: 20px;
+  background: #fffafc;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.topic-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--hcp-pink);
+  box-shadow: 0 16px 34px rgba(64, 24, 47, 0.09);
+}
+
+.topic-card h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  letter-spacing: -0.045em;
+}
+
+.topic-card p {
+  margin: 0;
+  color: var(--hcp-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.topic-card span {
+  margin-top: auto;
+  color: var(--hcp-pink-deep);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.trust-section {
+  background: #f1ecef;
+  color: var(--hcp-ink);
+}
+
+.trust-inner {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 54px;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.trust-grid strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.trust-grid p {
+  margin: 0;
+  color: var(--hcp-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.community-section {
+  background: #f8e9f1;
+}
+
+.community-inner h2 span {
+  color: var(--hcp-pink-deep);
+}
+
+@media (max-width: 960px) {
+  .topic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .trust-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 760px) {
+  .topic-directory-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .topic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topic-card {
+    min-height: 185px;
+  }
+}
+
 .campaign-detail-hero {
   overflow: hidden;
   padding: clamp(44px, 7vw, 88px) 0 clamp(42px, 6vw, 75px);
@@ -1725,9 +1905,7 @@ summary:focus-visible {
 }
 
 .health-guides-block {
-  margin-top: clamp(42px, 6vw, 76px);
-  padding-top: clamp(30px, 4vw, 48px);
-  border-top: 1px solid rgba(97, 47, 75, 0.16);
+  margin-bottom: clamp(42px, 6vw, 76px);
 }
 
 .health-guides-heading {
@@ -1736,6 +1914,40 @@ summary:focus-visible {
   align-items: end;
   gap: clamp(24px, 5vw, 70px);
   margin-bottom: 24px;
+}
+
+.campaign-library-block {
+  padding-top: clamp(30px, 4vw, 48px);
+  border-top: 1px solid rgba(97, 47, 75, 0.16);
+}
+
+.campaign-library-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+  align-items: end;
+  gap: clamp(24px, 5vw, 70px);
+  margin-bottom: 24px;
+}
+
+.campaign-library-heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.campaign-library-heading h3 {
+  max-width: 580px;
+  margin: 0;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+}
+
+.campaign-library-heading > p {
+  max-width: 500px;
+  margin: 0;
+  color: var(--hcp-muted);
+  font-size: 13px;
+  line-height: 1.7;
 }
 
 .health-guides-heading h3 {
@@ -1873,6 +2085,12 @@ summary:focus-visible {
   }
 
   .health-guides-heading {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+  }
+
+  .campaign-library-heading {
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
     gap: 18px;

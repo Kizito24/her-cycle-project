@@ -1,7 +1,7 @@
 const navigation = [
-  { label: 'Our approach', href: '#approach' },
-  { label: 'Our work', href: '#our-work' },
+  { label: 'Topics', href: '#topics' },
   { label: 'Resources', href: '#resources' },
+  { label: 'Our approach', href: '#approach' },
   { label: 'Community', href: '#community' },
 ]
 

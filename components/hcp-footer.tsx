@@ -36,7 +36,7 @@ export function SiteFooter({ homeHref = '' }: { homeHref?: string }) {
         </div>
         <nav className="footer-nav" aria-label="Footer navigation">
           <a href={sectionHref('#approach')}>Our approach</a>
-          <a href={sectionHref('#our-work')}>Our work</a>
+          <a href={sectionHref('#topics')}>Topics</a>
           <a href={sectionHref('#resources')}>Resources</a>
           <a href={sectionHref('#next-event')}>Community class</a>
         </nav>

@@ -1,4 +1,9 @@
-import { ApproachSection, FocusAreasSection, ResourcesSection } from './hcp-content'
+import {
+  ApproachSection,
+  ResourcesSection,
+  TopicDirectory,
+  TrustSection,
+} from './hcp-content'
 import { CommunityEventSection } from './hcp-event'
 import { SiteFooter, CommunitySection } from './hcp-footer'
 import { SiteHeader } from './hcp-header'
@@ -10,9 +15,10 @@ export function HerCycleSite() {
       <SiteHeader />
       <main>
         <HeroSection />
-        <ApproachSection />
-        <FocusAreasSection />
+        <TopicDirectory />
         <ResourcesSection />
+        <ApproachSection />
+        <TrustSection />
         <CommunityEventSection />
         <CommunitySection />
       </main>
