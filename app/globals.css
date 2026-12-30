@@ -21,13 +21,14 @@
   --background: #fff9fc;
   --foreground: #25151f;
   --hcp-ink: #25151f;
-  --hcp-pink: #ed3aa1;
+  --hcp-pink: #ff4cba;
   --hcp-pink-deep: #bf1a7c;
   --hcp-blush: #f9e8f1;
   --hcp-paper: #fff9fc;
   --hcp-muted: #73636d;
   --hcp-line: #ead8e1;
   --hcp-plum: #35172d;
+  --font-argentum: 'Argentum Sans', ui-sans-serif, sans-serif;
   --shell: 1240px;
 }
 
@@ -45,7 +46,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--font-argentum);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -176,7 +177,7 @@ summary:focus-visible {
   overflow: hidden;
   padding: clamp(54px, 7vw, 100px) 0 0;
   background:
-    radial-gradient(ellipse at 93% 6%, rgba(237, 58, 161, 0.12), transparent 24%),
+    radial-gradient(ellipse at 93% 6%, rgba(255, 76, 186, 0.12), transparent 24%),
     var(--background);
 }
 
@@ -221,7 +222,7 @@ summary:focus-visible {
   flex: 0 0 auto;
   border-radius: 50%;
   background: var(--hcp-pink);
-  box-shadow: 0 0 0 4px rgba(237, 58, 161, 0.14);
+  box-shadow: 0 0 0 4px rgba(255, 76, 186, 0.14);
 }
 
 .hero-copy h1 {
@@ -266,7 +267,7 @@ summary:focus-visible {
 }
 
 .button-primary:hover {
-  background: #f05cac;
+  background: var(--hcp-pink);
 }
 
 .button-quiet {
@@ -305,7 +306,7 @@ summary:focus-visible {
   border: 1px solid var(--hcp-pink-deep);
   border-radius: 50%;
   color: var(--hcp-pink-deep);
-  font-family: Georgia, serif;
+  font-family: var(--font-argentum);
   font-size: 18px;
   font-style: italic;
   font-weight: 700;
@@ -350,7 +351,7 @@ summary:focus-visible {
   height: 42px;
   top: 3px;
   left: -22px;
-  background: rgba(237, 58, 161, 0.16);
+  background: rgba(255, 76, 186, 0.16);
 }
 
 .hero-bottom {
@@ -396,7 +397,7 @@ summary:focus-visible {
 }
 
 .belief-heading h2 span {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-argentum);
   font-weight: 500;
   font-style: italic;
   letter-spacing: -0.06em;
@@ -593,11 +594,11 @@ summary:focus-visible {
 }
 
 .resource-image-1 {
-  background: #ef39a2;
+  background: var(--hcp-pink);
 }
 
 .resource-image-2 {
-  background: #f54aad;
+  background: var(--hcp-pink);
 }
 
 .resource-image-3 {
@@ -720,7 +721,7 @@ summary:focus-visible {
   border-radius: 999px;
   background: #fff9fc;
   color: var(--hcp-ink);
-  font-family: Georgia, serif;
+  font-family: var(--font-argentum);
   font-size: 13px;
   font-style: italic;
   box-shadow: 0 9px 23px rgba(12, 5, 10, 0.18);
@@ -730,12 +731,12 @@ summary:focus-visible {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #ff92cf;
+  color: var(--hcp-pink);
 }
 
 .event-live-dot {
-  background: #ff92cf;
-  box-shadow: 0 0 0 4px rgba(255, 146, 207, 0.16);
+  background: var(--hcp-pink);
+  box-shadow: 0 0 0 4px rgba(255, 76, 186, 0.16);
 }
 
 .event-copy h2 {
@@ -748,7 +749,7 @@ summary:focus-visible {
 }
 
 .event-copy h2 span {
-  color: #ff72bc;
+  color: var(--hcp-pink);
 }
 
 .event-description {
@@ -776,7 +777,7 @@ summary:focus-visible {
 }
 
 .detail-label {
-  color: #ff92cf;
+  color: var(--hcp-pink);
   font-size: 10px;
   font-weight: 900;
   letter-spacing: 0.13em;
@@ -1337,7 +1338,7 @@ summary:focus-visible {
 
 .belief-section .eyebrow,
 .belief-section .belief-heading h2 span {
-  color: #ff92cf;
+  color: var(--hcp-pink);
 }
 
 .belief-section .belief-copy p {
@@ -1513,7 +1514,7 @@ summary:focus-visible {
   overflow: hidden;
   padding: clamp(44px, 7vw, 88px) 0 clamp(42px, 6vw, 75px);
   background:
-    radial-gradient(ellipse at 89% 7%, rgba(237, 58, 161, 0.12), transparent 27%),
+    radial-gradient(ellipse at 89% 7%, rgba(255, 76, 186, 0.12), transparent 27%),
     var(--background);
 }
 
@@ -2057,7 +2058,7 @@ summary:focus-visible {
   font-weight: 750;
   line-height: 1.6;
   text-decoration: underline;
-  text-decoration-color: rgba(239, 57, 162, 0.55);
+  text-decoration-color: rgba(255, 76, 186, 0.55);
   text-underline-offset: 4px;
 }
 
@@ -2103,7 +2104,7 @@ summary:focus-visible {
 .campaign-editorial-page .campaign-detail-hero {
   padding-bottom: clamp(54px, 7vw, 86px);
   background:
-    radial-gradient(ellipse at 82% 10%, rgba(237, 58, 161, 0.19), transparent 29%),
+    radial-gradient(ellipse at 82% 10%, rgba(255, 76, 186, 0.19), transparent 29%),
     var(--hcp-plum);
   color: #fff9fc;
 }
@@ -2114,7 +2115,7 @@ summary:focus-visible {
 
 .campaign-editorial-page .campaign-breadcrumbs a,
 .campaign-editorial-page .campaign-detail-topline .eyebrow {
-  color: #ff92cf;
+  color: var(--hcp-pink);
 }
 
 .campaign-editorial-page .campaign-detail-heading {
@@ -2148,7 +2149,7 @@ summary:focus-visible {
 .campaign-editorial-page .campaign-detail-title {
   max-width: 700px;
   margin: 0;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-argentum);
   font-size: clamp(56px, 7.2vw, 92px);
   font-weight: 500;
   letter-spacing: -0.065em;
@@ -2216,7 +2217,7 @@ summary:focus-visible {
 }
 
 .campaign-editorial-page .campaign-article-intro {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-argentum);
   font-size: clamp(29px, 3.5vw, 42px);
   font-weight: 500;
   letter-spacing: -0.045em;
@@ -2241,7 +2242,7 @@ summary:focus-visible {
 }
 
 .campaign-editorial-page .campaign-article-section h3 {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-argentum);
   font-size: clamp(23px, 2.5vw, 31px);
   font-weight: 500;
   letter-spacing: -0.04em;
@@ -2263,7 +2264,7 @@ summary:focus-visible {
 }
 
 .campaign-editorial-page .campaign-takeaway span {
-  color: #ff92cf;
+  color: var(--hcp-pink);
 }
 
 .campaign-editorial-page .campaign-takeaway p {
@@ -2276,7 +2277,7 @@ summary:focus-visible {
 }
 
 .campaign-editorial-page .campaign-related-heading h2 {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-argentum);
   font-weight: 500;
   letter-spacing: -0.05em;
 }

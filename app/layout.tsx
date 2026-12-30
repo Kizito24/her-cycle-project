@@ -1,5 +1,11 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
+import '@fontsource/argentum-sans/latin-400.css'
+import '@fontsource/argentum-sans/latin-500.css'
+import '@fontsource/argentum-sans/latin-600.css'
+import '@fontsource/argentum-sans/latin-700.css'
+import '@fontsource/argentum-sans/latin-800.css'
+import '@fontsource/argentum-sans/latin-900.css'
 import './globals.css'
 
 export const metadata: Metadata = {
